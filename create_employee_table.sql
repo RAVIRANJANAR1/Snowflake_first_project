@@ -1,0 +1,1 @@
+CREATE TABLE HR_DATA.employee (\n    employee_id INT PRIMARY KEY,\n    name VARCHAR(100),\n    email VARCHAR(100),\n    department VARCHAR(50),\n    salary DECIMAL(10, 2),\n    hire_date DATE\n);
